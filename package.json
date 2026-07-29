@@ -1,0 +1,10 @@
+{
+  "name": "proyecto-ana-cero",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "latest",
+    "cors": "latest",
+    "express": "latest"
+  }
+}
