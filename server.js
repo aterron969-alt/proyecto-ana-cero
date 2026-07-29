@@ -22,7 +22,7 @@ app.post('/api/chat', async (req, res) => {
         const userMessage = req.body.message;
         
         const response = await ai.models.generateContent({
-            model: 'gemini-flash',
+            model: 'gemini-2.5-flash',
             contents: userMessage,
             config: {
                 systemInstruction: systemInstruction,
